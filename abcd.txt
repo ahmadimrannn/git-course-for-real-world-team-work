@@ -1,3 +1,4 @@
 hello
 this is the navbar feature
 hello everybody, the purpose of this line is to understand the use of git pull
+now we will learn about merging through this line.
